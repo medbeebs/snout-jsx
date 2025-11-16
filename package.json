@@ -1,0 +1,43 @@
+{
+    "name": "snout-jsx",
+    "private": false,
+    "version": "1.0.0",
+    "description": "Snout is a small React-like JSX-supportive framework",
+    "type": "module",
+    "main": "src/index.ts",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.js"
+        },
+        "./jsx-runtime": {
+            "types": "./dist/jsx-runtime.d.ts",
+            "import": "./dist/jsx-runtime.js",
+            "require": "./dist/jsx-runtime.js"
+        },
+        "./jsx-dev-runtime": {
+            "types": "./dist/jsx-runtime.d.ts",
+            "import": "./dist/jsx-runtime.js",
+            "require": "./dist/jsx-runtime.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "dist/index.d.ts"
+    ],
+    "scripts": {
+        "build": "tsc && vite build",
+        "lint": "oxlint .",
+        "lint:fix": "oxlint . --fix"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "oxlint": "^1.28.0",
+        "typescript": "~5.9.3",
+        "vite": "^7.2.2",
+        "vite-plugin-dts": "^4.5.4"
+    }
+}
