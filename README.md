@@ -1,5 +1,9 @@
 # Snout
 
+![NPM Version](https://img.shields.io/npm/v/snout-jsx?style=for-the-badge)
+![NPM License](https://img.shields.io/npm/l/snout-jsx?style=for-the-badge)
+![NPM Type Definitions](https://img.shields.io/npm/types/snout-jsx?style=for-the-badge)
+
 Snout is a React-like JSX-supportive framework written in typescript under 400 lines of code.
 
 # Why

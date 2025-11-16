@@ -1,8 +1,18 @@
 {
     "name": "snout-jsx",
     "private": false,
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Snout is a small React-like JSX-supportive framework",
+    "keywords": [
+        "reactive-framework",
+        "jsx-runtime",
+        "snout"
+    ],
+    "homepage": "https://github.com/medbeebs/snout-jsx",
+    "bugs": {
+        "url": "https://github.com/medbeebs/snout-jsx/issues"
+    },
+    "license": "MIT",
     "type": "module",
     "main": "src/index.ts",
     "types": "./dist/index.d.ts",
